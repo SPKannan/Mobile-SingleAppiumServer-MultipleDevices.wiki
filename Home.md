@@ -1,4 +1,4 @@
-# How to setup Appium Mobile Farm : Step by step Guide 
+# How to setup Appium Mobile Farm : Step by Step Guide 
 
 1. Setting up Tools and Environment for Mobile testing
 2. Configuring Appium Grid using Selenium Standalone Server **one** device Mapped to **One** Server
